@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+.grade{
+    display: grid;
+    grid-template-areas: "cabecalho cabecalho cabecalho" "menu conteudo bara-lateral" "rodape rodape rodape";
+    grid-template-columns:200px 1fr 200px;
+    grid-template-rows: 80px 1fr 60px;
+    height: 100vh;
+    padding: 10px;
+    background-color: #f0f4f8;
+}
+.cabecalho{
+    background-color: #1976D2;
+    grid-area: cabecalho;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+.menu{
+    grid-template-areas: area;
+    background-color: #2196F3;
+    padding: 10px;
+}
+.menu ul{
+    list-style: none;
+    padding: 0;
+}
+.menu ul li{
+    margin-bottom: 10px;
+}
+.menu a{
+    color: white;
+    text-decoration: none;
+    padding: 5px;
+    display: block;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+.menu a:hover{
+    background-color: #1565c0;
+}
+.conteudo{
+    background-color: #ffffff;
+    grid-template-areas: conteudo;
+    padding: 20px;
+}
+.conteudo p{
+    text-align: justify;
+}
+.conteudo button{
+    padding: 10px 15px;
+    font-size: 16px;
+    background-color: #1976D2;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.conteudo button:hover{
+    background-color: #0d47a1;
+}
+.bara-lateral{
+    grid-area: bara-lateral;
+    background-color: #bbdefb;
+    padding: 20px;
+}
+.bara-lateral input{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 4px;
+}
+.bara-lateral button{
+    width: 100%;
+    padding: 8px;
+    background-color: #1565c0;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.bara-lateral button:hover{
+    background-color: #0b47a1;
+}
+.rodape{
+    grid-area: rodape;
+    background-color: #1976D2;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
